@@ -1,0 +1,42 @@
+ELEMENTOS
+headers/Encabezado: Encabezado de la pagina, titulos buscador etc
+Nav/Navegación: Categorias, ofertas dependiendo de la pagina, cambios en la pagina
+main/Principal: contenido principal de la pagina
+aside/Laterales: elementos de navegacion en una pagina normalmente se encuentran en los lados
+footers/Pie de pagina: elementos en las partes inferiores de una pagina
+
+ETIQUETAS
+DOCTYPE: define el estilo que escribire
+html: etiqueta para abrir y cerrar, define todo lo que nosotros hagamos, parametro (lang: lenguaje aplicación ayuda a que lo buscadores encuentren y dan resultados mas exactos)
+Head: etiqueta que contiene todo lo que es información del main
+meta: etiqueta que indica la codificacción en la que esta los archivos (describe con UTF-8) por ejemplo ayuda a agregar tildes y ñ
+content: etiqueta que indica el ancho (resolución) y escala (zoom) se muestran los elementos
+title: etiqueta para ponerle titulo a la web
+body: etiqueta que es el cuerpo de la pagina web (toda la parte visual) conocido como el contenedor mas largo
+
+LOS TRES ELEMENTOS
+html: cuerpo
+css: elementos visuales
+javascript: codigo
+
+ETIQUETAS BASICAS
+h1,2,3,4,5,6: titulos
+a: links con parametro (href)
+ol: listas ordenadas (en secuencia) item li de lista
+ul: listas no ordenas (con punticos)
+button: boton para hacer una acción
+input: el dato que voy a recolectar  ejemplos:       
+        <input type="text">
+        <input type="password">
+        <input type="number"> 
+        <input type="tel">
+        <input type="radio">
+        <input type="date">
+        <input type="image">
+        <input type="checkbox">
+        <input type="file">
+        <input type="color">
+        <input type="time">
+br: salto de linea (espacio)
+
+CSS
