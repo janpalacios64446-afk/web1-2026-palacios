@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratorio del event loop · Sesión 9</title>
+  <style>
+    :root{color-scheme:light;--ink:#26312a;--paper:#f6f4ee;--green:#6e8a70;--line:#dcded4}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Arial,sans-serif}
+    main{width:min(760px,92vw);margin:50px auto}.back{font-size:13px;color:var(--green)}.eyebrow{margin-top:45px;font:11px monospace;letter-spacing:.14em;color:#737a70}
+    h1{font:clamp(38px,7vw,62px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:12px 0}h1 em{color:var(--green)}.lede{color:#626a61}
+    button{border:0;background:var(--ink);color:white;padding:13px 18px;margin:18px 0;cursor:pointer;font:inherit}
+    button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+    ol{padding-left:28px;background:#fff;border:1px solid var(--line);min-height:180px}
+    li{padding:10px 8px;border-bottom:1px solid #efeee9}li:last-child{border:0}.sync{color:#526451}.micro{color:#79603f}.timer{color:#586e8b}
+    .note{font-size:13px;color:#72776f;margin-top:18px}
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← Mercadito Caldas</a>
+  <p class="eyebrow">SESIÓN 09 · MÓDULOS ES · EVENT LOOP</p>
+  <h1>¿Quién corre <em>primero?</em></h1>
+  <p class="lede">Ejecuta el ejemplo y observa cómo termina primero el código síncrono, luego la microtarea de Promise y al final el temporizador.</p>
+  <button id="run" type="button">Ejecutar el ejemplo</button>
+  <ol id="log" aria-live="polite" aria-label="Orden de ejecución"></ol>
+  <p class="note">Idea clave: setTimeout con cero milisegundos no interrumpe el código actual. Su callback espera en la cola de tareas.</p>
+</main>
+<script type="module">
+const runButton = document.querySelector("#run");
+const log = document.querySelector("#log");
+let runId = 0;
+function addLine(text, className) {
+  const item = document.createElement("li");
+  item.className = className;
+  item.textContent = text;
+  log.append(item);
+}
+runButton.addEventListener("click", () => {
+  const currentRun = ++runId;
+  log.replaceChildren();
+  addLine("1. Código síncrono: inicio", "sync");
+  Promise.resolve().then(() => {
+    if (currentRun === runId) addLine("3. Microtarea: callback de Promise", "micro");
+  });
+  window.setTimeout(() => {
+    if (currentRun === runId) addLine("4. Tarea: callback de setTimeout", "timer");
+  }, 0);
+  addLine("2. Código síncrono: fin", "sync");
+});
+</script>
+</body>
+</html>
