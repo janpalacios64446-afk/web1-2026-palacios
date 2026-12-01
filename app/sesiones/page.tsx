@@ -11,7 +11,7 @@ const sessions = [
  ['08','DOM y eventos','Interacción y eventos de usuario.','/practicas/memoria/index.html'],
  ['09','Módulos y event loop','Orden de tareas y módulos de JavaScript.','/practicas/event-loop.html'],
  ['10','Promesas y APIs REST','Carga asíncrona y estados de respuesta.','/practicas/trivia/index.html'],
- ['11','TypeScript','Tipos y validación de datos desconocidos.','/sesiones/sesion-11/index.html'],
+ ['11','TypeScript','Tipos y validación de datos desconocidos.','/sesiones/sesion-11'],
  ['12','React: componentes y estado','Filtros y bolsa de compra del catálogo.','/#productos'],
  ['13','Hooks y ciclo de vida','useEffect cierra la bolsa con Escape y limpia el listener.','/#productos'],
  ['14','Next.js y renderizado','Inicio interactivo, políticas estáticas y catálogo dinámico.','/catalogo'],
