@@ -1,8 +1,10 @@
 # Mercadito Caldas · Proyecto integrador Web 1
 
-**Estudiante:** Jan Poul Palacios Andrade · **Código:** 64446  
-**Correo:** jan,palacios64446@ucaldas.edu.co  
-**GitHub:** [janpalacios64446-afk](https://github.com/janpalacios64446-afk) · [Repositorio del curso](https://github.com/janpalacios64446-afk/web1-2026-palacios)
+- **Nombre:** Jan Poul Palacios Andrade
+- **Código:** 64446
+- **Correo:** jan,palacios64446@ucaldas.edu.co
+- **GitHub:** [janpalacios64446-afk](https://github.com/janpalacios64446-afk)
+- **Repositorio:** [web1-2026-palacios](https://github.com/janpalacios64446-afk/web1-2026-palacios)
 
 Proyecto de tienda web de muestra con catálogo filtrable, bolsa de compras interactiva e información de compra. Reúne conceptos vistos entre las sesiones 1 y 14. Es un prototipo académico: no procesa pagos ni pedidos reales.
 
@@ -46,7 +48,5 @@ La página [/sesiones](http://localhost:3000/sesiones) tiene el índice y enlaza
 - `public/practicas/`: ejercicios de las sesiones.
 - `sesiones/sesion-11-typescript/`: fuentes del ejercicio TypeScript.
 - `docs/sesiones-01-14.md`: bitácora del recorrido.
-- `IA.md`: reservado en blanco mientras se confirma con el profesor si debe diligenciarse.
 
-El catálogo usa productos e inventario ficticios. El correo se copió exactamente como fue proporcionado; confirma que la coma antes de `palacios` sea intencional antes de publicar el perfil.
-
+El catálogo usa productos e inventario ficticios.
