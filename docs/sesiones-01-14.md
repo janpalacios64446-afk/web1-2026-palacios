@@ -16,7 +16,7 @@ Proyecto integrador: **Mercadito Caldas**, prototipo de tienda local. Las práct
 | 10 | Promesas y APIs REST | Práctica con carga asíncrona y estados de respuesta. |
 | 11 | TypeScript estricto | Tipos y validación de datos externos; diagnóstico real TS18047 y comprobación de elementos DOM. |
 | 12 | React: componentes, props y estado | Tarjetas de producto, categorías y bolsa. |
-| 13 | Hooks y ciclo de vida | Estado reactivo de filtros y cantidades de compra. |
+| 13 | Hooks y ciclo de vida | `useEffect` registra Escape para cerrar la bolsa y limpia el listener. |
 | 14 | Next.js y renderizado | Portada interactiva, políticas estáticas y catálogo dinámico. |
 
 La bolsa y los precios son demostrativos. No se hacen cobros ni se envían pedidos.

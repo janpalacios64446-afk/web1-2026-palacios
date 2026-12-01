@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import './tienda.css';
 
 type Product = { id: number; name: string; category: string; price: number; oldPrice?: number; mark: string; tone: string; detail: string; };
@@ -19,6 +19,14 @@ export default function Storefront() {
   const [category, setCategory] = useState('Todo');
   const [cart, setCart] = useState<Record<number, number>>({});
   const [cartOpen, setCartOpen] = useState(false);
+  useEffect(() => {
+    if (!cartOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setCartOpen(false);
+    };
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, [cartOpen]);
   const visible = products.filter(p => category === 'Todo' || p.category === category);
   const entries = useMemo(() => products.filter(p => cart[p.id]).map(p => ({ ...p, qty: cart[p.id] })), [cart]);
   const count = entries.reduce((sum, item) => sum + item.qty, 0);

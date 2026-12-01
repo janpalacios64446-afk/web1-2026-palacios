@@ -39,7 +39,7 @@ La página [/sesiones](http://localhost:3000/sesiones) tiene el índice y enlaza
 | 9 | Módulos y event loop |
 | 10 | Promesas y consumo de API en la práctica |
 | 11 | TypeScript y validación de datos |
-| 12–13 | Componentes React, estado y efectos para filtros y bolsa |
+| 12–13 | Componentes React, estado de la bolsa y efecto de teclado con limpieza al cerrar |
 | 14 | Next.js: portada interactiva, políticas estáticas y catálogo dinámico |
 
 ## Estructura

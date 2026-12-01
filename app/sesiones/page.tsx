@@ -13,7 +13,7 @@ const sessions = [
  ['10','Promesas y APIs REST','Carga asíncrona y estados de respuesta.','/practicas/trivia/index.html'],
  ['11','TypeScript','Tipos y validación de datos desconocidos.','/sesiones/sesion-11/index.html'],
  ['12','React: componentes y estado','Filtros y bolsa de compra del catálogo.','/#productos'],
- ['13','Hooks y ciclo de vida','Estado de bolsa e interacción en la tienda.','/#productos'],
+ ['13','Hooks y ciclo de vida','useEffect cierra la bolsa con Escape y limpia el listener.','/#productos'],
  ['14','Next.js y renderizado','Inicio interactivo, políticas estáticas y catálogo dinámico.','/catalogo'],
 ];
 export default function Sessions(){return <main className="content-page"><Link className="back-link" href="/">← Volver a Mercadito Caldas</Link><p className="eyebrow">PORTAFOLIO WEB 1 · RECORRIDO ACADÉMICO</p><h1>De la primera etiqueta<br/>a una <em>tienda web.</em></h1><p className="intro">Las sesiones muestran los conceptos y prácticas trabajados; el proyecto integrador los reúne en el escaparate y catálogo.</p><div className="session-list">{sessions.map(([n,title,desc,href])=><article key={n}><span>{n}</span><div><h2>{title}</h2><p>{desc}</p></div><Link href={href}>Abrir ↗</Link></article>)}</div></main>}
